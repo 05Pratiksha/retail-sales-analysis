@@ -1,0 +1,10 @@
+Total revenue        : Rs 18,946,575
+Total orders         : 6,000
+Average order value  : Rs 3,158
+Unique customers     : 800
+Repeat customer rate : 99.9%
+Top category         : Electronics (36.3% of revenue)
+Top region           : North (30.1% of revenue)
+Best month           : 2023-12 (Rs 1,367,210)
+Revenue growth 2023->2024: -2.0%
+Avg delivery days    : 5.0
